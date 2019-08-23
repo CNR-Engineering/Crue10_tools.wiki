@@ -1,5 +1,5 @@
 ```
-usage: write_cli_usage.py [-v] etu_path
+usage: crue10_xsd_validator.py [-v] etu_path
 
 ________________________________________________________________________________
 

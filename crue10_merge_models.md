@@ -1,5 +1,5 @@
 ```
-usage: write_cli_usage.py [-v]
+usage: crue10_merge_models.py [-v]
                           [--etu_path_list ETU_PATH_LIST [ETU_PATH_LIST ...]]
                           [--mo_name_list MO_NAME_LIST [MO_NAME_LIST ...]]
                           [--suffix_list SUFFIX_LIST [SUFFIX_LIST ...]]

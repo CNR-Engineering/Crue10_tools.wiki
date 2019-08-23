@@ -1,5 +1,5 @@
 ```
-usage: write_cli_usage.py [-v] [--sep SEP] [--prog {dot,neato,fdp,sfdp}]
+usage: crue10_model_topographical_graph.py [-v] [--sep SEP] [--prog {dot,neato,fdp,sfdp}]
                           etu_path mo_name out_files [out_files ...]
 
 ________________________________________________________________________________
