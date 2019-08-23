@@ -11,11 +11,12 @@ Fusionner des sous-modèles dans un même sous-modèle
 Pour l'instant, seules les lois de frottement sont suffixées
 ________________________________________________________________________________
 
-~> Positional and compulsory arguments:
+~> Arguments positionnels obligatoires:
   output_folder         nom du dossier de sortie
 
-~> Optional arguments:
-  -v, --verbose         increase output verbosity (default: False)
+~> Arguments optionnels:
+  -v, --verbose         rendre le script plus verbeux (mode debug) (default:
+                        False)
   --etu_path_list ETU_PATH_LIST [ETU_PATH_LIST ...]
                         liste des chemins vers des fichiers etu.xml (default:
                         None)

@@ -1,7 +1,6 @@
 ```
-usage: write_cli_usage.py [-v] [--out_png OUT_PNG] [--out_svg OUT_SVG]
-                          [--sep SEP]
-                          fichier_dc
+usage: write_cli_usage.py [-v] [--sep SEP] [--prog {dot,neato,fdp,sfdp}]
+                          fichier_dc out_files [out_files ...]
 
 ________________________________________________________________________________
 
@@ -21,14 +20,17 @@ Générer un schéma topologique sous forme d'image png à partir d'un fichier d
 L'image de sortie est écrasée si elle existe
 ________________________________________________________________________________
 
-~> Positional and compulsory arguments:
-  fichier_dc         fichier d'entrée dc (format géométrie Crue9)
+~> Arguments positionnels obligatoires:
+  fichier_dc            fichier d'entrée dc (format géométrie Crue9)
+  out_files             fichier(s) de sortie (formats possibles: png, svg,
+                        dot)
 
-~> Optional arguments:
-  -v, --verbose      increase output verbosity (default: False)
-  --out_png OUT_PNG  fichier de sortie au format png (default: None)
-  --out_svg OUT_SVG  fichier de sortie au format svg (default: None)
-  --sep SEP          ratio pour modifier l'espacement (par ex. 0.5 ou 2) [1
-                     par défaut] (default: 1)
+~> Arguments optionnels:
+  -v, --verbose         rendre le script plus verbeux (mode debug) (default:
+                        False)
+  --sep SEP             ratio pour modifier l'espacement (par ex. 0.5 ou 2)
+                        (default: 0.8)
+  --prog {dot,neato,fdp,sfdp}
+                        outil de rendu (default: dot)
 ```
 

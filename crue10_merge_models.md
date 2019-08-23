@@ -13,13 +13,14 @@ La liste des suffixes permet de renommer les lois de frottement pour éviter les
 TODO: Copy initial conditions!
 ________________________________________________________________________________
 
-~> Positional and compulsory arguments:
+~> Arguments positionnels obligatoires:
   etu_path_out          chemin vers l'étude à écrire
   out_name              nom générique pour les scénario, modèle et sous-modèle
                         (sans le suffixe)
 
-~> Optional arguments:
-  -v, --verbose         increase output verbosity (default: False)
+~> Arguments optionnels:
+  -v, --verbose         rendre le script plus verbeux (mode debug) (default:
+                        False)
   --etu_path_list ETU_PATH_LIST [ETU_PATH_LIST ...]
                         liste des chemins vers les fichiers etu.xml (default:
                         None)

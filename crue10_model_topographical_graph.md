@@ -11,16 +11,17 @@ Générer un schéma topologique sous forme d'image png/svg à partir d'un modè
 Les fichiers de sortie sont écrasés s'ils existent
 ________________________________________________________________________________
 
-~> Positional and compulsory arguments:
+~> Arguments positionnels obligatoires:
   etu_path              fichier d'entrée etu.xml
   mo_name               nom du modèle
   out_files             fichier(s) de sortie (formats possibles: png, svg,
-                        dot...)
+                        dot)
 
-~> Optional arguments:
-  -v, --verbose         increase output verbosity (default: False)
-  --sep SEP             ratio pour modifier l'espacement (par ex. 0.5 ou 2) [1
-                        par défaut] (default: 0.8)
+~> Arguments optionnels:
+  -v, --verbose         rendre le script plus verbeux (mode debug) (default:
+                        False)
+  --sep SEP             ratio pour modifier l'espacement (par ex. 0.5 ou 2)
+                        (default: 0.8)
   --prog {dot,neato,fdp,sfdp}
                         outil de rendu (default: dot)
 ```

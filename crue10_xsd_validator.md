@@ -6,10 +6,10 @@ ________________________________________________________________________________
 Check against XSD validation every crue10 xml files included in the target study (etu.xml file)
 ________________________________________________________________________________
 
-~> Positional and compulsory arguments:
+~> Arguments positionnels obligatoires:
   etu_path       path to etu.xml file
 
-~> Optional arguments:
-  -v, --verbose  increase output verbosity (default: False)
+~> Arguments optionnels:
+  -v, --verbose  rendre le script plus verbeux (mode debug) (default: False)
 ```
 
