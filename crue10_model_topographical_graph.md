@@ -5,7 +5,8 @@ usage: crue10_model_topographical_graph.py [-v] [--sep SEP] [--prog {dot,neato,f
 ________________________________________________________________________________
 
 @brief:
-Générer un schéma topologique sous forme d'image png/svg à partir d'un modèle d'une étude Crue10
+Générer un schéma topologique sous forme d'image png/svg
+à partir d'un modèle d'une étude Crue10
 
 @warnings:
 Les fichiers de sortie sont écrasés s'ils existent

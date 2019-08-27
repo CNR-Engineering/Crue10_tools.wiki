@@ -3,7 +3,8 @@ usage: crue10_xsd_validator.py [-v] etu_path
 
 ________________________________________________________________________________
 
-Check against XSD validation every crue10 xml files included in the target study (etu.xml file)
+Check against XSD validation every crue10 xml files
+included in the target study (etu.xml file)
 ________________________________________________________________________________
 
 ~> Arguments positionnels obligatoires:
