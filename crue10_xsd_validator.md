@@ -8,7 +8,7 @@ included in the target study (etu.xml file)
 ________________________________________________________________________________
 
 ~> Arguments positionnels obligatoires:
-  etu_path       path to etu.xml file
+  etu_path       chemin vers l'étude Crue10 à lire (fichier etu.xml)
 
 ~> Arguments optionnels:
   -v, --verbose  rendre le script plus verbeux (mode debug) (default: False)
