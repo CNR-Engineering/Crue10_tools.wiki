@@ -16,7 +16,7 @@ Générer un schéma topologique sous forme d'image png/svg à partir d'un fichi
 * la coloration des lignes dépend du type de branches
 * la forme des noeuds et des casiers (avec leur nom associé) sont différentes
 * les parties commentées ou shunter (par un GOTO) sont ignorées
-* Les noms des branches et noeuds sont écrits en masjuscules
+* les noms des branches et noeuds sont écrits en masjuscules
     (Crue9 n'étant pas sensible à la casse)
 * les mots-clés (BRANCHE et GOTO) peuvent être indifférement
     en minuscules ou en majuscules.
@@ -28,8 +28,8 @@ ________________________________________________________________________________
 
 ~> Arguments positionnels obligatoires:
   fichier_dc            fichier d'entrée dc (format géométrie Crue9)
-  out_files             liste des fichier(s) à écrire (formats possibles: png,
-                        svg, dot)
+  out_files             liste des fichier(s) à écrire (formats possibles :
+                        png, svg, dot)
 
 ~> Arguments optionnels:
   -v, --verbose         rendre le script plus verbeux (mode debug) (default:

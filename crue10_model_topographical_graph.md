@@ -15,23 +15,20 @@ Générer un schéma topologique sous forme d'image png/svg
     une flèche (branche fluviale) ou un symbole qui est "côté noeud aval"
     (la seule exception concerne les branches orifices dont la position du symbole
     tient compte du sens de l'orifice)
+* les branches ou sous-modèles inactifs sont en pointillés
 * la coloration des lignes dépend du type de branches
 * la forme des noeuds et des casiers (avec leur nom associé) sont différentes
-* les parties commentées ou shunter (par un GOTO) sont ignorées
-* Les noms des branches et noeuds sont écrits en masjuscules
-    (Crue9 n'étant pas sensible à la casse)
-* les mots-clés (BRANCHE et GOTO) peuvent être indifférement
-    en minuscules ou en majuscules.
 * le rendu du graphique est configurable avec les options `--sep` et `--prog`
 
 # Avertissements
-Les fichiers en sortie sont écrasés s'ils existent déjà________________________________________________________________________________
+Les fichiers en sortie sont écrasés s'ils existent déjà
+________________________________________________________________________________
 
 ~> Arguments positionnels obligatoires:
   etu_path              chemin vers l'étude Crue10 à lire (fichier etu.xml)
   mo_name               nom du modèle (avec le preffixe Mo_)
-  out_files             liste des fichier(s) à écrire (formats possibles: png,
-                        svg, dot)
+  out_files             liste des fichier(s) à écrire (formats possibles :
+                        png, svg, dot)
 
 ~> Arguments optionnels:
   -v, --verbose         rendre le script plus verbeux (mode debug) (default:
