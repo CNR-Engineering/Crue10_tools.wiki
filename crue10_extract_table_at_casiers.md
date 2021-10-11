@@ -5,7 +5,7 @@ usage: crue10_extract_table_at_casiers.py [-v] [--sc_name SC_NAME] [--run_id RUN
 
 ________________________________________________________________________________
 
-Extraire un tableau pour un Run en transitoire
+Extraire un tableau pour un Run en transitoire :
 - zfond : point le plus bas du casier (issu de la géométrie des PCS)
 - zmax : niveau maximum
 - hmoy : hauteur moyenne maximum, calculée comme ratio Vol/Splan
