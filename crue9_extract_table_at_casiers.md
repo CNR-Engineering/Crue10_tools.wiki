@@ -7,8 +7,8 @@ Extraire un tableau pour un Run en transitoire avec comme colonne :
 - emh: nom de l'EMH
 - Q: débit maximum (m3/s)
 - Z: niveau maximum (mNGF)
-- surf(m2): surface (m²)
-- vol.(mm3): volume (m³)
+- surf(m2): surface planimétrique (m²)
+- vol.(mm3): volume (Mm³)
 - hmoy : hauteur moyenne maximum, calculée comme ratio Vol/Splan (m)
 
 Pour avoir un fichier ERS exploitable, il faut appeler IMPRES avec la carte `EXCEL` et une série de cartes `CASIER`
