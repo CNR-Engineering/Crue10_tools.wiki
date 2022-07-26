@@ -1,4 +1,4 @@
- scripts en ligne de commande sont documentés dans ce wiki.
+Les scripts en ligne de commande (dossier `cli` des sources) sont documentés dans ce wiki.
 
 Utilisez le bandeau latéral pour voir l'aide de l'outil souhaité.
 
