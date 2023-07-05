@@ -1,7 +1,7 @@
 ```
 usage: crue10_extract_table_at_casiers.py [-v] [--sc_name SC_NAME] [--run_id RUN_ID]
                           [--start_time START_TIME] [--end_time END_TIME]
-                          etu_path calc_unsteady csv_path
+                          etu_path calc_trans csv_path
 
 ________________________________________________________________________________
 
@@ -15,7 +15,7 @@ ________________________________________________________________________________
 
 ~> Arguments positionnels obligatoires:
   etu_path              chemin vers l'étude Crue10 à lire (fichier etu.xml)
-  calc_unsteady         nom du calcul transitoire
+  calc_trans            nom du calcul transitoire
   csv_path              chemin vers le fichier CSV de sortie
 
 ~> Arguments optionnels:

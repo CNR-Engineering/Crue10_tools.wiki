@@ -3,7 +3,7 @@ usage: crue10_merge_models.py [-v]
                           [--etu_path_list ETU_PATH_LIST [ETU_PATH_LIST ...]]
                           [--mo_name_list MO_NAME_LIST [MO_NAME_LIST ...]]
                           [--suffix_list SUFFIX_LIST [SUFFIX_LIST ...]]
-                          [--nodes_to_share [NODES_TO_SHARE [NODES_TO_SHARE ...]]]
+                          [--nodes_to_share [NODES_TO_SHARE ...]]
                           etu_path_out out_name
 
 ________________________________________________________________________________
@@ -30,7 +30,7 @@ ________________________________________________________________________________
 ~> Arguments optionnels:
   -v, --verbose         rendre le script plus verbeux (mode debug) (default:
                         False)
-  --nodes_to_share [NODES_TO_SHARE [NODES_TO_SHARE ...]]
+  --nodes_to_share [NODES_TO_SHARE ...]
                         liste des noeuds à fusionner (séparateur virgule)
                         (default: [])
 
