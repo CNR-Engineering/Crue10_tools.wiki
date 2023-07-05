@@ -11,7 +11,7 @@ https://github.com/CNR-Engineering/Crue10_tools
 | [crue10_model_extract_shp](https://github.com/CNR-Engineering/Crue10_tools/wiki/crue10_model_extract_shp) | Exporter la géométrie d'un modèle Crue10 en shp |
 | [crue10_model_for_maps](https://github.com/CNR-Engineering/Crue10_tools/wiki/crue10_model_for_maps) | Exporter les EMHs dans des fichiers shp pour CNR Maps (carte GéoGAMA-Crue) |
 | [crue10_model_geom_to_mascaret](https://github.com/CNR-Engineering/Crue10_tools/wiki/crue10_model_geom_to_mascaret) | Convertir la géométrie d'un modèle Crue10 au format Mascaret (geo/georef) |
-| [crue10_model_topographical_graph](https://github.com/CNR-Engineering/Crue10_tools/wiki/crue10_model_topographical_graph) | Génération d'un schéma topologique à partir d'un XXX |
+| [crue10_model_topographical_graph](https://github.com/CNR-Engineering/Crue10_tools/wiki/crue10_model_topographical_graph) | Génération d'un schéma topologique à partir d'un modèle Crue10 |
 | [crue10_run](https://github.com/CNR-Engineering/Crue10_tools/wiki/crue10_run) | Lance un run Crue10 complet |
 | [crue10_run_and_post_from_modifications](https://github.com/CNR-Engineering/Crue10_tools/wiki/crue10_run_and_post_from_modifications) | Lance et exploite une simulation Crue10 |
 | [crue10_xsd_validator](https://github.com/CNR-Engineering/Crue10_tools/wiki/crue10_xsd_validator) | Lancement de la validation XSD sur chaque fichier XML composant l'étude |
